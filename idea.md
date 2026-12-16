@@ -1,0 +1,6 @@
+Problem: Households and busy caregivers routinely forget when opened or perishable pantry items expire, leading to wasted groceries and last-minute missing ingredients—for example, discovering an unopened carton of broth or a tub of Greek yogurt expired three days before meal prep.
+Who: Busy individuals, caregivers, and low-energy/ADHD-friendly households who want a fast, offline terminal check without managing a phone app or cloud account.
+Today: They either rely on memory, sticky notes on the fridge, or a messy notes app, which means items get buried and only noticed when already spoiled or when they are already at the grocery store.
+Alternatives: (1) Mobile pantry apps like Pantry Check or NoWaste, which require manual phone tapping, accounts, or subscriptions and aren't scriptable/local-first; (2) Generic spreadsheet templates, which require opening a spreadsheet and manually sorting dates or writing formulas to filter expiring items.
+Why this wins: A zero-dependency Python CLI stores everything in a plain local JSON file, warns about items expiring within N days in one command, and prints a copy-pasteable shopping remainder list for items that are expired, expiring soon, or marked low.
+VERDICT: BUILD
